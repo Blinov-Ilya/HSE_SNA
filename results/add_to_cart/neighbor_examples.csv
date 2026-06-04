@@ -1,0 +1,51 @@
+product_id,product_name,neighbor_id,neighbor_name,neighbor_category,cosine
+1025,E-book Coral 475,689,Jeans HoneyDew 694,Fashion,0.35737624764442444
+1025,E-book Coral 475,810,Hoodie CornflowerBlue 702,Fashion,0.357330858707428
+1025,E-book Coral 475,1162,Puzzle Coral 686,Toys,0.3543890416622162
+1025,E-book Coral 475,917,Hardcover LimeGreen 360,Books,0.34895414113998413
+1025,E-book Coral 475,598,Tennis Racket HoneyDew 154,Sports,0.348037451505661
+1025,E-book Coral 475,250,Lamp SeaGreen 357,Home & Kitchen,0.3364250659942627
+1025,E-book Coral 475,642,Yoga Mat Crimson 407,Sports,0.3144526481628418
+1025,E-book Coral 475,582,Cycling Helmet SandyBrown 923,Sports,0.31055688858032227
+1025,E-book Coral 475,918,E-book DeepPink 346,Books,0.30233049392700195
+1025,E-book Coral 475,232,Cookware DarkBlue 945,Home & Kitchen,0.299854576587677
+62,Mouse DarkOrchid 254,301,Cookware Chartreuse 977,Home & Kitchen,0.4558175802230835
+62,Mouse DarkOrchid 254,737,T-shirt Peru 273,Fashion,0.41238075494766235
+62,Mouse DarkOrchid 254,472,Moisturizer Salmon 586,Beauty,0.38925451040267944
+62,Mouse DarkOrchid 254,376,Moisturizer DarkKhaki 868,Beauty,0.35871416330337524
+62,Mouse DarkOrchid 254,241,Vacuum Orchid 536,Home & Kitchen,0.35523515939712524
+62,Mouse DarkOrchid 254,289,Cookware AntiqueWhite 220,Home & Kitchen,0.3121395707130432
+62,Mouse DarkOrchid 254,1183,Doll DodgerBlue 971,Toys,0.3118554651737213
+62,Mouse DarkOrchid 254,112,Webcam Olive 751,Electronics,0.3087945580482483
+62,Mouse DarkOrchid 254,776,Sneakers WhiteSmoke 684,Fashion,0.3053310215473175
+62,Mouse DarkOrchid 254,838,Jacket OrangeRed 272,Fashion,0.304548978805542
+390,Conditioner Snow 273,222,Air Fryer DarkKhaki 150,Home & Kitchen,0.4472534656524658
+390,Conditioner Snow 273,947,Paperback ForestGreen 548,Books,0.37618908286094666
+390,Conditioner Snow 273,324,Coffee Maker LightGoldenRodYellow 155,Home & Kitchen,0.36891862750053406
+390,Conditioner Snow 273,909,Paperback OliveDrab 301,Books,0.324739933013916
+390,Conditioner Snow 273,717,T-shirt MediumSlateBlue 812,Fashion,0.3230065703392029
+390,Conditioner Snow 273,251,Coffee Maker DarkViolet 927,Home & Kitchen,0.3204791247844696
+390,Conditioner Snow 273,136,Keyboard Orchid 648,Electronics,0.31310129165649414
+390,Conditioner Snow 273,964,Paperback LightBlue 178,Books,0.3100624680519104
+390,Conditioner Snow 273,500,Lipstick LightGray 248,Beauty,0.3099484145641327
+390,Conditioner Snow 273,90,Smartwatch MidnightBlue 531,Electronics,0.3054388165473938
+1100,Building Blocks MintCream 897,299,Blender SkyBlue 837,Home & Kitchen,0.43131163716316223
+1100,Building Blocks MintCream 897,837,T-shirt GhostWhite 514,Fashion,0.3717724680900574
+1100,Building Blocks MintCream 897,686,Jeans FireBrick 955,Fashion,0.36665230989456177
+1100,Building Blocks MintCream 897,1074,Building Blocks FloralWhite 871,Toys,0.3651267886161804
+1100,Building Blocks MintCream 897,758,Sneakers Lavender 680,Fashion,0.3471035659313202
+1100,Building Blocks MintCream 897,975,Paperback LemonChiffon 363,Books,0.3095408082008362
+1100,Building Blocks MintCream 897,400,Shampoo DarkCyan 753,Beauty,0.3052704632282257
+1100,Building Blocks MintCream 897,281,Vacuum DarkSeaGreen 751,Home & Kitchen,0.3028210699558258
+1100,Building Blocks MintCream 897,86,Mouse OliveDrab 474,Electronics,0.3026353120803833
+1100,Building Blocks MintCream 897,613,Cycling Helmet SlateBlue 853,Sports,0.30136895179748535
+1160,Board Game FireBrick 845,1035,Puzzle PaleTurquoise 142,Toys,0.46551042795181274
+1160,Board Game FireBrick 845,1180,Doll Gray 206,Toys,0.4040428102016449
+1160,Board Game FireBrick 845,282,Vacuum White 804,Home & Kitchen,0.3714451193809509
+1160,Board Game FireBrick 845,744,Sneakers SeaGreen 111,Fashion,0.3505170941352844
+1160,Board Game FireBrick 845,591,Yoga Mat LightSteelBlue 240,Sports,0.34209322929382324
+1160,Board Game FireBrick 845,122,Monitor Gainsboro 616,Electronics,0.33433157205581665
+1160,Board Game FireBrick 845,167,Smartwatch DarkOrange 759,Electronics,0.3305259346961975
+1160,Board Game FireBrick 845,1122,Doll Beige 168,Toys,0.31940382719039917
+1160,Board Game FireBrick 845,1177,Puzzle MediumAquaMarine 346,Toys,0.3168025612831116
+1160,Board Game FireBrick 845,593,Water Bottle Crimson 945,Sports,0.3133959174156189
