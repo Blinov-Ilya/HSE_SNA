@@ -1,0 +1,51 @@
+product_id,product_name,neighbor_id,neighbor_name,neighbor_category,cosine
+7,Headphones DarkGray 529,70,Headphones BlueViolet 569,Electronics,0.7996251583099365
+7,Headphones DarkGray 529,39,SSD DarkGray 312,Electronics,0.7957446575164795
+7,Headphones DarkGray 529,162,Monitor LightCoral 372,Electronics,0.7942870259284973
+7,Headphones DarkGray 529,31,Mouse DarkTurquoise 596,Electronics,0.7859418392181396
+7,Headphones DarkGray 529,168,Monitor SlateBlue 663,Electronics,0.7842684984207153
+7,Headphones DarkGray 529,138,Speaker OrangeRed 371,Electronics,0.778404951095581
+7,Headphones DarkGray 529,95,Keyboard IndianRed 897,Electronics,0.7765707969665527
+7,Headphones DarkGray 529,28,Monitor DarkSlateBlue 984,Electronics,0.7729825377464294
+7,Headphones DarkGray 529,163,Smartwatch MediumTurquoise 482,Electronics,0.7699778079986572
+7,Headphones DarkGray 529,58,Keyboard MediumSpringGreen 497,Electronics,0.7669501304626465
+883,E-book PaleGreen 357,946,E-book RosyBrown 381,Books,0.6962447762489319
+883,E-book PaleGreen 357,947,Paperback ForestGreen 548,Books,0.6690438389778137
+883,E-book PaleGreen 357,923,Paperback MistyRose 622,Books,0.6413251161575317
+883,E-book PaleGreen 357,919,Hardcover LavenderBlush 735,Books,0.6363208293914795
+883,E-book PaleGreen 357,909,Paperback OliveDrab 301,Books,0.6150862574577332
+883,E-book PaleGreen 357,896,Paperback MediumSeaGreen 799,Books,0.6116530895233154
+883,E-book PaleGreen 357,900,Hardcover LightSalmon 337,Books,0.6019790172576904
+883,E-book PaleGreen 357,884,Hardcover BlueViolet 336,Books,0.5977684259414673
+883,E-book PaleGreen 357,1022,Paperback BlanchedAlmond 209,Books,0.5920400619506836
+883,E-book PaleGreen 357,911,Paperback Plum 768,Books,0.5822274684906006
+904,E-book Bisque 801,944,E-book PeachPuff 118,Books,0.5541291236877441
+904,E-book Bisque 801,921,E-book MediumAquaMarine 662,Books,0.5295416712760925
+904,E-book Bisque 801,886,Paperback BlanchedAlmond 321,Books,0.5218347311019897
+904,E-book Bisque 801,879,Paperback Sienna 127,Books,0.518475353717804
+904,E-book Bisque 801,946,E-book RosyBrown 381,Books,0.49926385283470154
+904,E-book Bisque 801,1011,Hardcover LightCyan 255,Books,0.49007266759872437
+904,E-book Bisque 801,947,Paperback ForestGreen 548,Books,0.4871077537536621
+904,E-book Bisque 801,954,Hardcover DarkRed 972,Books,0.477871298789978
+904,E-book Bisque 801,1021,Hardcover GreenYellow 994,Books,0.4775169789791107
+904,E-book Bisque 801,881,E-book PaleVioletRed 459,Books,0.4773898422718048
+206,Toaster Green 169,315,Blender Green 977,Home & Kitchen,0.7857759594917297
+206,Toaster Green 169,309,Coffee Maker Black 343,Home & Kitchen,0.7827023863792419
+206,Toaster Green 169,307,Air Fryer Tan 935,Home & Kitchen,0.7396848201751709
+206,Toaster Green 169,194,Air Fryer FireBrick 640,Home & Kitchen,0.7301138639450073
+206,Toaster Green 169,258,Toaster DarkKhaki 752,Home & Kitchen,0.7223182320594788
+206,Toaster Green 169,287,Blender Purple 935,Home & Kitchen,0.7178522944450378
+206,Toaster Green 169,240,Coffee Maker DarkCyan 134,Home & Kitchen,0.7162566184997559
+206,Toaster Green 169,208,Toaster Snow 371,Home & Kitchen,0.7130864858627319
+206,Toaster Green 169,292,Coffee Maker DarkTurquoise 557,Home & Kitchen,0.7120183110237122
+206,Toaster Green 169,213,Lamp SeaShell 161,Home & Kitchen,0.7112069129943848
+1116,Puzzle Orange 783,1148,Doll Cyan 839,Toys,0.6537950038909912
+1116,Puzzle Orange 783,1088,Puzzle DodgerBlue 489,Toys,0.612014889717102
+1116,Puzzle Orange 783,1119,Board Game SteelBlue 872,Toys,0.5978853106498718
+1116,Puzzle Orange 783,1197,Building Blocks WhiteSmoke 876,Toys,0.5922006368637085
+1116,Puzzle Orange 783,1149,Building Blocks CadetBlue 267,Toys,0.5911717414855957
+1116,Puzzle Orange 783,1195,Board Game DarkKhaki 216,Toys,0.5846462249755859
+1116,Puzzle Orange 783,1055,Puzzle DarkGoldenRod 912,Toys,0.5838565826416016
+1116,Puzzle Orange 783,1041,Board Game MintCream 802,Toys,0.5773189067840576
+1116,Puzzle Orange 783,1151,Puzzle OldLace 463,Toys,0.575573742389679
+1116,Puzzle Orange 783,1031,Doll DarkGoldenRod 398,Toys,0.5687233805656433

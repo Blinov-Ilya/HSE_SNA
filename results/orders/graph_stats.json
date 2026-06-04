@@ -1,0 +1,8 @@
+{
+  "nodes": 14491,
+  "product_nodes": 1197,
+  "order_nodes": 13294,
+  "edges": 20384,
+  "sparse_values": 40768,
+  "isolated_products": 29
+}

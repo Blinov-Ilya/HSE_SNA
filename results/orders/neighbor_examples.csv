@@ -1,0 +1,51 @@
+product_id,product_name,neighbor_id,neighbor_name,neighbor_category,cosine
+591,Yoga Mat LightSteelBlue 240,815,Socks GoldenRod 963,Fashion,0.4097294211387634
+591,Yoga Mat LightSteelBlue 240,934,E-book YellowGreen 947,Books,0.3330399990081787
+591,Yoga Mat LightSteelBlue 240,181,Lamp Beige 615,Home & Kitchen,0.3239184319972992
+591,Yoga Mat LightSteelBlue 240,894,E-book MistyRose 109,Books,0.3169609308242798
+591,Yoga Mat LightSteelBlue 240,857,Paperback AliceBlue 509,Books,0.31621551513671875
+591,Yoga Mat LightSteelBlue 240,409,Serum MediumSlateBlue 420,Beauty,0.312969833612442
+591,Yoga Mat LightSteelBlue 240,76,Speaker SaddleBrown 673,Electronics,0.2928180694580078
+591,Yoga Mat LightSteelBlue 240,1042,Action Figure PapayaWhip 102,Toys,0.27740636467933655
+591,Yoga Mat LightSteelBlue 240,415,Shampoo LawnGreen 601,Beauty,0.2766675353050232
+591,Yoga Mat LightSteelBlue 240,897,Paperback Brown 781,Books,0.2748202979564667
+1177,Puzzle MediumAquaMarine 346,936,Paperback DodgerBlue 225,Books,0.3687598705291748
+1177,Puzzle MediumAquaMarine 346,778,Jeans Salmon 748,Fashion,0.365938276052475
+1177,Puzzle MediumAquaMarine 346,27,Speaker Brown 662,Electronics,0.3634184002876282
+1177,Puzzle MediumAquaMarine 346,1148,Doll Cyan 839,Toys,0.35645321011543274
+1177,Puzzle MediumAquaMarine 346,121,Mouse SlateBlue 586,Electronics,0.3353356122970581
+1177,Puzzle MediumAquaMarine 346,48,Webcam SaddleBrown 437,Electronics,0.32400697469711304
+1177,Puzzle MediumAquaMarine 346,827,Hoodie Chartreuse 889,Fashion,0.32194969058036804
+1177,Puzzle MediumAquaMarine 346,179,Vacuum DodgerBlue 485,Home & Kitchen,0.3208007216453552
+1177,Puzzle MediumAquaMarine 346,278,Lamp Tomato 492,Home & Kitchen,0.3195105493068695
+1177,Puzzle MediumAquaMarine 346,743,Jeans Wheat 471,Fashion,0.3085225820541382
+1042,Action Figure PapayaWhip 102,1171,Board Game SteelBlue 583,Toys,0.3510172963142395
+1042,Action Figure PapayaWhip 102,781,Sneakers LemonChiffon 468,Fashion,0.3394339978694916
+1042,Action Figure PapayaWhip 102,275,Lamp Chocolate 506,Home & Kitchen,0.3348633646965027
+1042,Action Figure PapayaWhip 102,495,Conditioner Green 153,Beauty,0.32845646142959595
+1042,Action Figure PapayaWhip 102,429,Lipstick Fuchsia 838,Beauty,0.32236677408218384
+1042,Action Figure PapayaWhip 102,859,Paperback LightSeaGreen 157,Books,0.3216925263404846
+1042,Action Figure PapayaWhip 102,364,Lipstick MediumSlateBlue 310,Beauty,0.31674185395240784
+1042,Action Figure PapayaWhip 102,1020,E-book Crimson 778,Books,0.29987937211990356
+1042,Action Figure PapayaWhip 102,30,Smartwatch PeachPuff 280,Electronics,0.2942258417606354
+1042,Action Figure PapayaWhip 102,185,Toaster DarkViolet 133,Home & Kitchen,0.2915841042995453
+534,Water Bottle OldLace 823,531,Yoga Mat DarkSlateBlue 487,Sports,0.4049714505672455
+534,Water Bottle OldLace 823,411,Serum LightGreen 744,Beauty,0.39959651231765747
+534,Water Bottle OldLace 823,621,Water Bottle LimeGreen 999,Sports,0.3426763415336609
+534,Water Bottle OldLace 823,1067,Action Figure Tan 935,Toys,0.329660028219223
+534,Water Bottle OldLace 823,1133,Board Game CornflowerBlue 691,Toys,0.3237491846084595
+534,Water Bottle OldLace 823,1099,Puzzle OliveDrab 561,Toys,0.32234805822372437
+534,Water Bottle OldLace 823,1188,Building Blocks LightGray 949,Toys,0.31625139713287354
+534,Water Bottle OldLace 823,276,Blender MidnightBlue 854,Home & Kitchen,0.306949645280838
+534,Water Bottle OldLace 823,747,Sneakers DarkMagenta 544,Fashion,0.3026266098022461
+534,Water Bottle OldLace 823,39,SSD DarkGray 312,Electronics,0.29044967889785767
+366,Lipstick Purple 747,426,Serum LightSteelBlue 639,Beauty,0.4211503267288208
+366,Lipstick Purple 747,171,Monitor SkyBlue 594,Electronics,0.3667280673980713
+366,Lipstick Purple 747,1033,Board Game Orchid 902,Toys,0.3648030459880829
+366,Lipstick Purple 747,1189,Building Blocks DarkOrange 225,Toys,0.3564852476119995
+366,Lipstick Purple 747,412,Serum DarkSeaGreen 566,Beauty,0.35571885108947754
+366,Lipstick Purple 747,713,Hoodie Violet 959,Fashion,0.3499354124069214
+366,Lipstick Purple 747,1182,Building Blocks PaleGreen 905,Toys,0.3468458652496338
+366,Lipstick Purple 747,245,Lamp DimGray 651,Home & Kitchen,0.34358859062194824
+366,Lipstick Purple 747,876,Hardcover GoldenRod 826,Books,0.34258392453193665
+366,Lipstick Purple 747,447,Moisturizer OrangeRed 906,Beauty,0.33542025089263916
