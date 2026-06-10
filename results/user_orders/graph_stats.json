@@ -1,0 +1,9 @@
+{
+  "nodes": 11729,
+  "product_nodes": 1197,
+  "user_nodes": 10532,
+  "edges": 32176,
+  "weighted_pairs": 32273,
+  "sparse_values": 64352,
+  "isolated_products": 8
+}

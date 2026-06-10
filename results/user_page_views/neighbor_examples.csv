@@ -1,0 +1,51 @@
+product_id,product_name,neighbor_id,neighbor_name,neighbor_category,cosine
+749,Sneakers DeepSkyBlue 742,760,Jacket LimeGreen 606,Fashion,0.42126259207725525
+749,Sneakers DeepSkyBlue 742,745,Jacket RosyBrown 185,Fashion,0.413101464509964
+749,Sneakers DeepSkyBlue 742,851,Dress OldLace 292,Fashion,0.4039716124534607
+749,Sneakers DeepSkyBlue 742,707,Hoodie LightGoldenRodYellow 967,Fashion,0.3944820165634155
+749,Sneakers DeepSkyBlue 742,814,Socks Magenta 735,Fashion,0.3855411112308502
+749,Sneakers DeepSkyBlue 742,828,T-shirt DarkViolet 748,Fashion,0.3835815489292145
+749,Sneakers DeepSkyBlue 742,806,Sneakers Gray 121,Fashion,0.3804819881916046
+749,Sneakers DeepSkyBlue 742,849,Jeans BlanchedAlmond 232,Fashion,0.37805894017219543
+749,Sneakers DeepSkyBlue 742,848,Dress SeaGreen 201,Fashion,0.3751530647277832
+749,Sneakers DeepSkyBlue 742,750,Dress DeepPink 357,Fashion,0.3732435703277588
+359,Serum MintCream 129,429,Lipstick Fuchsia 838,Beauty,0.7394952178001404
+359,Serum MintCream 129,367,Shampoo Azure 910,Beauty,0.71402907371521
+359,Serum MintCream 129,496,Lipstick LightBlue 766,Beauty,0.7020167708396912
+359,Serum MintCream 129,1138,Doll DarkGoldenRod 156,Toys,0.6837310791015625
+359,Serum MintCream 129,1151,Puzzle OldLace 463,Toys,0.6770240068435669
+359,Serum MintCream 129,1137,Building Blocks Moccasin 702,Toys,0.6739572882652283
+359,Serum MintCream 129,994,E-book GoldenRod 812,Books,0.6732765436172485
+359,Serum MintCream 129,1123,Building Blocks AliceBlue 722,Toys,0.6699905395507812
+359,Serum MintCream 129,1193,Puzzle RoyalBlue 416,Toys,0.6661463975906372
+359,Serum MintCream 129,424,Moisturizer Wheat 743,Beauty,0.6613729000091553
+1027,Board Game DarkGreen 345,1127,Action Figure RosyBrown 882,Toys,0.6477298736572266
+1027,Board Game DarkGreen 345,980,E-book SandyBrown 645,Books,0.6474012732505798
+1027,Board Game DarkGreen 345,974,E-book LightCoral 987,Books,0.6156006455421448
+1027,Board Game DarkGreen 345,1144,Building Blocks DarkSeaGreen 909,Toys,0.6078065037727356
+1027,Board Game DarkGreen 345,1177,Puzzle MediumAquaMarine 346,Toys,0.6034231185913086
+1027,Board Game DarkGreen 345,1098,Action Figure DimGray 373,Toys,0.597495973110199
+1027,Board Game DarkGreen 345,289,Cookware AntiqueWhite 220,Home & Kitchen,0.5934169292449951
+1027,Board Game DarkGreen 345,1143,Doll BlueViolet 178,Toys,0.5878584384918213
+1027,Board Game DarkGreen 345,1014,Hardcover Aqua 928,Books,0.5863019227981567
+1027,Board Game DarkGreen 345,873,Hardcover Navy 896,Books,0.5858657956123352
+588,Water Bottle DarkBlue 459,563,Tennis Racket Brown 552,Sports,0.6717813014984131
+588,Water Bottle DarkBlue 459,866,E-book MintCream 762,Books,0.644194483757019
+588,Water Bottle DarkBlue 459,927,E-book OrangeRed 173,Books,0.6415673494338989
+588,Water Bottle DarkBlue 459,827,Hoodie Chartreuse 889,Fashion,0.6345126032829285
+588,Water Bottle DarkBlue 459,662,Water Bottle GreenYellow 644,Sports,0.6332271695137024
+588,Water Bottle DarkBlue 459,873,Hardcover Navy 896,Books,0.6316460967063904
+588,Water Bottle DarkBlue 459,973,Paperback Orchid 530,Books,0.6234984397888184
+588,Water Bottle DarkBlue 459,910,E-book LightCoral 471,Books,0.6146986484527588
+588,Water Bottle DarkBlue 459,934,E-book YellowGreen 947,Books,0.6140801906585693
+588,Water Bottle DarkBlue 459,1082,Board Game Brown 135,Toys,0.6074584722518921
+259,Lamp Violet 138,612,Cycling Helmet SpringGreen 400,Sports,0.5612914562225342
+259,Lamp Violet 138,620,Tennis Racket PaleGreen 431,Sports,0.5224637389183044
+259,Lamp Violet 138,223,Cookware Khaki 557,Home & Kitchen,0.45791131258010864
+259,Lamp Violet 138,365,Serum Salmon 968,Beauty,0.45711636543273926
+259,Lamp Violet 138,555,Dumbbell GreenYellow 959,Sports,0.4532613456249237
+259,Lamp Violet 138,442,Lipstick RosyBrown 771,Beauty,0.44983309507369995
+259,Lamp Violet 138,936,Paperback DodgerBlue 225,Books,0.44671034812927246
+259,Lamp Violet 138,273,Toaster PeachPuff 473,Home & Kitchen,0.445659339427948
+259,Lamp Violet 138,184,Cookware MistyRose 969,Home & Kitchen,0.4454454183578491
+259,Lamp Violet 138,335,Blender Pink 290,Home & Kitchen,0.4451447129249573

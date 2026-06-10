@@ -1,0 +1,51 @@
+product_id,product_name,neighbor_id,neighbor_name,neighbor_category,cosine
+401,Moisturizer LightGoldenRodYellow 575,1118,Action Figure RosyBrown 973,Toys,0.35216885805130005
+401,Moisturizer LightGoldenRodYellow 575,574,Cycling Helmet SlateBlue 881,Sports,0.343185693025589
+401,Moisturizer LightGoldenRodYellow 575,857,Paperback AliceBlue 509,Books,0.3423684537410736
+401,Moisturizer LightGoldenRodYellow 575,219,Coffee Maker Moccasin 182,Home & Kitchen,0.337876558303833
+401,Moisturizer LightGoldenRodYellow 575,158,Webcam Cornsilk 396,Electronics,0.32964131236076355
+401,Moisturizer LightGoldenRodYellow 575,513,Sunscreen Orange 916,Beauty,0.32846522331237793
+401,Moisturizer LightGoldenRodYellow 575,961,Hardcover LightGoldenRodYellow 786,Books,0.3264758884906769
+401,Moisturizer LightGoldenRodYellow 575,368,Lipstick OliveDrab 533,Beauty,0.30627888441085815
+401,Moisturizer LightGoldenRodYellow 575,388,Sunscreen WhiteSmoke 761,Beauty,0.3008560836315155
+401,Moisturizer LightGoldenRodYellow 575,380,Sunscreen BlueViolet 319,Beauty,0.2996422052383423
+219,Coffee Maker Moccasin 182,357,Conditioner PeachPuff 275,Beauty,0.3889419138431549
+219,Coffee Maker Moccasin 182,186,Vacuum YellowGreen 584,Home & Kitchen,0.34721559286117554
+219,Coffee Maker Moccasin 182,624,Yoga Mat MediumTurquoise 462,Sports,0.3436819314956665
+219,Coffee Maker Moccasin 182,401,Moisturizer LightGoldenRodYellow 575,Beauty,0.337876558303833
+219,Coffee Maker Moccasin 182,1063,Action Figure DarkTurquoise 818,Toys,0.3377487361431122
+219,Coffee Maker Moccasin 182,972,Paperback Coral 779,Books,0.33576399087905884
+219,Coffee Maker Moccasin 182,1124,Board Game SlateGray 468,Toys,0.33573484420776367
+219,Coffee Maker Moccasin 182,477,Lipstick AliceBlue 285,Beauty,0.3287127614021301
+219,Coffee Maker Moccasin 182,918,E-book DeepPink 346,Books,0.3229137659072876
+219,Coffee Maker Moccasin 182,490,Moisturizer Olive 583,Beauty,0.321869432926178
+886,Paperback BlanchedAlmond 321,57,Headphones Snow 918,Electronics,0.3693530559539795
+886,Paperback BlanchedAlmond 321,897,Paperback Brown 781,Books,0.35235634446144104
+886,Paperback BlanchedAlmond 321,1070,Building Blocks MediumVioletRed 266,Toys,0.32548069953918457
+886,Paperback BlanchedAlmond 321,959,E-book Navy 584,Books,0.31110769510269165
+886,Paperback BlanchedAlmond 321,1024,E-book SkyBlue 267,Books,0.3014078140258789
+886,Paperback BlanchedAlmond 321,609,Tennis Racket DarkOliveGreen 161,Sports,0.29818177223205566
+886,Paperback BlanchedAlmond 321,1010,E-book GreenYellow 713,Books,0.2979069948196411
+886,Paperback BlanchedAlmond 321,651,Water Bottle DeepPink 471,Sports,0.2859954237937927
+886,Paperback BlanchedAlmond 321,459,Lipstick Aquamarine 196,Beauty,0.2810526490211487
+886,Paperback BlanchedAlmond 321,16,Keyboard CornflowerBlue 450,Electronics,0.27910900115966797
+1179,Building Blocks Blue 257,1120,Board Game Purple 134,Toys,0.3902866840362549
+1179,Building Blocks Blue 257,98,Speaker LightBlue 158,Electronics,0.3860797584056854
+1179,Building Blocks Blue 257,51,Webcam LightBlue 848,Electronics,0.366763174533844
+1179,Building Blocks Blue 257,48,Webcam SaddleBrown 437,Electronics,0.32634538412094116
+1179,Building Blocks Blue 257,823,Jeans GhostWhite 146,Fashion,0.3157818913459778
+1179,Building Blocks Blue 257,822,Sneakers Snow 121,Fashion,0.3088778257369995
+1179,Building Blocks Blue 257,480,Shampoo MediumPurple 409,Beauty,0.30081647634506226
+1179,Building Blocks Blue 257,314,Toaster Thistle 805,Home & Kitchen,0.2985648512840271
+1179,Building Blocks Blue 257,1192,Puzzle MistyRose 968,Toys,0.2982022762298584
+1179,Building Blocks Blue 257,542,Yoga Mat AliceBlue 405,Sports,0.29763928055763245
+1175,Board Game Tan 139,1072,Puzzle DodgerBlue 928,Toys,0.4508519768714905
+1175,Board Game Tan 139,452,Sunscreen MediumSpringGreen 247,Beauty,0.36827993392944336
+1175,Board Game Tan 139,589,Yoga Mat Sienna 226,Sports,0.34259989857673645
+1175,Board Game Tan 139,1017,Paperback Navy 693,Books,0.328417032957077
+1175,Board Game Tan 139,1163,Building Blocks MediumVioletRed 446,Toys,0.3085128366947174
+1175,Board Game Tan 139,928,E-book DimGray 727,Books,0.3063310384750366
+1175,Board Game Tan 139,674,Water Bottle PapayaWhip 987,Sports,0.30535560846328735
+1175,Board Game Tan 139,705,Jeans LawnGreen 779,Fashion,0.3049403131008148
+1175,Board Game Tan 139,682,Yoga Mat LimeGreen 459,Sports,0.2952316105365753
+1175,Board Game Tan 139,321,Air Fryer Tan 326,Home & Kitchen,0.29334184527397156

@@ -1,0 +1,51 @@
+product_id,product_name,neighbor_id,neighbor_name,neighbor_category,cosine
+413,Moisturizer Brown 791,1170,Doll LightCyan 982,Toys,0.46761101484298706
+413,Moisturizer Brown 791,428,Serum SteelBlue 170,Beauty,0.4564152956008911
+413,Moisturizer Brown 791,375,Moisturizer Khaki 546,Beauty,0.43811166286468506
+413,Moisturizer Brown 791,367,Shampoo Azure 910,Beauty,0.43627607822418213
+413,Moisturizer Brown 791,1099,Puzzle OliveDrab 561,Toys,0.4311913847923279
+413,Moisturizer Brown 791,945,E-book SpringGreen 159,Books,0.42599913477897644
+413,Moisturizer Brown 791,392,Serum DarkCyan 813,Beauty,0.40645110607147217
+413,Moisturizer Brown 791,1028,Puzzle Orchid 600,Toys,0.4054028391838074
+413,Moisturizer Brown 791,927,E-book OrangeRed 173,Books,0.39400729537010193
+413,Moisturizer Brown 791,979,Paperback DarkGreen 669,Books,0.3897993266582489
+340,Coffee Maker DeepSkyBlue 740,208,Toaster Snow 371,Home & Kitchen,0.41262924671173096
+340,Coffee Maker DeepSkyBlue 740,1197,Building Blocks WhiteSmoke 876,Toys,0.39324644207954407
+340,Coffee Maker DeepSkyBlue 740,761,Jacket DarkSalmon 406,Fashion,0.3911997079849243
+340,Coffee Maker DeepSkyBlue 740,1013,Paperback GreenYellow 472,Books,0.38853567838668823
+340,Coffee Maker DeepSkyBlue 740,1186,Building Blocks OldLace 658,Toys,0.3815602660179138
+340,Coffee Maker DeepSkyBlue 740,115,Smartwatch DarkBlue 961,Electronics,0.37948134541511536
+340,Coffee Maker DeepSkyBlue 740,268,Cookware SteelBlue 419,Home & Kitchen,0.36657893657684326
+340,Coffee Maker DeepSkyBlue 740,500,Lipstick LightGray 248,Beauty,0.36440351605415344
+340,Coffee Maker DeepSkyBlue 740,1184,Puzzle LightSeaGreen 614,Toys,0.3617361783981323
+340,Coffee Maker DeepSkyBlue 740,958,Hardcover LightGreen 573,Books,0.3558301329612732
+430,Serum LightPink 782,433,Serum LightCoral 902,Beauty,0.4855932593345642
+430,Serum LightPink 782,1119,Board Game SteelBlue 872,Toys,0.48526233434677124
+430,Serum LightPink 782,355,Moisturizer PaleGreen 842,Beauty,0.4650516211986542
+430,Serum LightPink 782,378,Lipstick LightGray 606,Beauty,0.4639546275138855
+430,Serum LightPink 782,263,Air Fryer HotPink 308,Home & Kitchen,0.4421733617782593
+430,Serum LightPink 782,426,Serum LightSteelBlue 639,Beauty,0.4115486145019531
+430,Serum LightPink 782,1075,Action Figure CornflowerBlue 738,Toys,0.38673365116119385
+430,Serum LightPink 782,583,Water Bottle SeaGreen 190,Sports,0.383267343044281
+430,Serum LightPink 782,156,Smartwatch Moccasin 101,Electronics,0.38271504640579224
+430,Serum LightPink 782,1032,Building Blocks DodgerBlue 692,Toys,0.3728311061859131
+429,Lipstick Fuchsia 838,823,Jeans GhostWhite 146,Fashion,0.4824485778808594
+429,Lipstick Fuchsia 838,390,Conditioner Snow 273,Beauty,0.4792396128177643
+429,Lipstick Fuchsia 838,1162,Puzzle Coral 686,Toys,0.45357221364974976
+429,Lipstick Fuchsia 838,453,Lipstick Gray 652,Beauty,0.42854660749435425
+429,Lipstick Fuchsia 838,428,Serum SteelBlue 170,Beauty,0.42445051670074463
+429,Lipstick Fuchsia 838,943,Paperback DarkGray 479,Books,0.42005813121795654
+429,Lipstick Fuchsia 838,412,Serum DarkSeaGreen 566,Beauty,0.4181043207645416
+429,Lipstick Fuchsia 838,977,E-book Violet 600,Books,0.4127051830291748
+429,Lipstick Fuchsia 838,778,Jeans Salmon 748,Fashion,0.406655877828598
+429,Lipstick Fuchsia 838,1120,Board Game Purple 134,Toys,0.4049786627292633
+869,Paperback DarkCyan 587,867,Paperback Magenta 823,Books,0.4501485526561737
+869,Paperback DarkCyan 587,866,E-book MintCream 762,Books,0.4423303008079529
+869,Paperback DarkCyan 587,1180,Doll Gray 206,Toys,0.4326714277267456
+869,Paperback DarkCyan 587,1119,Board Game SteelBlue 872,Toys,0.42547741532325745
+869,Paperback DarkCyan 587,368,Lipstick OliveDrab 533,Beauty,0.4218704104423523
+869,Paperback DarkCyan 587,591,Yoga Mat LightSteelBlue 240,Sports,0.4129900634288788
+869,Paperback DarkCyan 587,612,Cycling Helmet SpringGreen 400,Sports,0.39459627866744995
+869,Paperback DarkCyan 587,391,Conditioner MediumOrchid 693,Beauty,0.39004459977149963
+869,Paperback DarkCyan 587,480,Shampoo MediumPurple 409,Beauty,0.38370639085769653
+869,Paperback DarkCyan 587,1096,Doll PaleGoldenRod 548,Toys,0.36544185876846313
