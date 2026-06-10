@@ -3,6 +3,8 @@
   "product_nodes": 1197,
   "session_nodes": 32164,
   "edges": 49141,
-  "sparse_values": 98282,
-  "isolated_products": 6
+  "dgl_edges": 229925,
+  "isolated_products": 6,
+  "model": "GraphSAGE",
+  "feature_dim": 5
 }
